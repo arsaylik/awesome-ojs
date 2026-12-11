@@ -114,6 +114,7 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Open Science Badges](https://github.com/NateWr/openScienceBadges) - Displays the Center for Open Science badges for open data, materials and preregistration.
 - [Publication Facts Label](https://github.com/pkp/pflPlugin) - Shows readers a short label with facts about the article and the journal.
 - [Dataverse](https://github.com/lepidus/dataversePlugin) - Deposits research data in Dataverse during submission.
+- [DISCO](https://github.com/Academic-Journals-cz/disco) - Discoverability companion helps journals to be more visible for Aggregators / Indexing services / Readers / Authors / Reviewers
 
 ### Full Text and Galleys
 
