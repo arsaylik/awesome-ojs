@@ -45,6 +45,7 @@ Every entry was checked when it was added: the link works, and the project is ei
 - [Docker for OJS](https://gitlab.com/pkp-org/docker/ojs) - The earlier official Docker setup for OJS.
 - [dojo](https://github.com/marcbria/dojo) - Ansible playbooks for a Debian server that runs OJS in Docker behind Traefik.
 - [ojs_updater](https://github.com/ubffm/ojs_updater) - Command-line tool that upgrades a single OJS installation to a newer release.
+- [PKP URL Health Monitor](https://github.com/marcbria/pkpUrlDashboard) - Checks OJS urls 
 
 ## Themes
 
