@@ -43,8 +43,8 @@ Every entry was checked when it was added: the link works, and the project is ei
 - [pkp/containers](https://github.com/pkp/containers) - Official OCI (Docker) image generator for OJS, OMP and OPS, with a ready Docker Compose setup.
 - [dojo](https://github.com/marcbria/dojo) - Ansible playbooks for a Debian server that runs OJS and OMP in Docker behind Traefik.
 - [ojs_updater](https://github.com/ubffm/ojs_updater) - Command-line tool that upgrades a single OJS installation to a newer release.
-- [ojsExtraTools](https://github.com/marcbria/ojsExtraTools) - Some bashscripts helpers created to upgrade and maintain OJS.
-- [PKP URL Health Monitor](https://github.com/marcbria/pkpUrlDashboard) - Checks OJS urls 
+- [ojsExtraTools](https://github.com/marcbria/ojsExtraTools) - Bash helper scripts to upgrade and maintain OJS, including dockgradeMe for upgrades across several versions.
+- [PKP URL Health Monitor](https://github.com/marcbria/pkpUrlDashboard) - Finds routing and redirect problems in OJS and OMP sites behind a reverse proxy.
 
 ## Themes
 
@@ -114,7 +114,7 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Open Science Badges](https://github.com/NateWr/openScienceBadges) - Displays the Center for Open Science badges for open data, materials and preregistration.
 - [Publication Facts Label](https://github.com/pkp/pflPlugin) - Shows readers a short label with facts about the article and the journal.
 - [Dataverse](https://github.com/lepidus/dataversePlugin) - Deposits research data in Dataverse during submission.
-- [DISCO](https://github.com/Academic-Journals-cz/disco) - Discoverability companion helps journals to be more visible for Aggregators / Indexing services / Readers / Authors / Reviewers
+- [DISCO](https://github.com/Academic-Journals-cz/disco) - Discoverability companion that helps journals reach aggregators, indexing services and readers.
 
 ### Full Text and Galleys
 
