@@ -81,6 +81,9 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [iThenticate](https://github.com/pkp/plagiarism) - Sends submissions to iThenticate for similarity checking.
 - [Web of Science Reviewer Locator](https://github.com/clarivate/wos_reviewer_locator_plugin_ojs) - Suggests reviewers from Web of Science (needs a Clarivate subscription).
 - [Web of Science Reviewer Recognition](https://github.com/clarivate/wos_reviewer_recognition_plugin_ojs_3) - Lets reviewers get credit for their reviews in Web of Science.
+- [Dossier Manager](https://github.com/cboulanger/ojs-dossier-manager) - Plans special issues and thematic sections with invited contributions, personal submission links and deadline reminders (OJS 3.5).
+- [Editor Assignments](https://github.com/cboulanger/ojs-editor-assignments) - Lists each editor's active submissions for journal managers and lets them reassign or remove editors (OJS 3.5).
+- [Document Preview](https://github.com/cboulanger/ojs-document-preview) - Previews DOCX, ODT, PDF and image submission files in the browser without downloading them (OJS 3.5).
 
 ### Metadata and Identifiers
 
@@ -101,6 +104,7 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Zenodo](https://github.com/pkp/zenodo) - Exports articles to Zenodo.
 - [PubMed Central](https://github.com/pkp/pubmedCentral) - Exports articles for PubMed Central.
 - [COinS](https://github.com/pkp/coins) - Embeds OpenURL COinS so reference managers can pick up articles.
+- [TR Dizin Export](https://github.com/ojs-services/trdizin) - Exports issue metadata as the JSON file that TR Dizin, the national journal index of Türkiye, takes for upload (OJS 3.3).
 
 ### Discovery and Open Science
 
@@ -168,6 +172,7 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Admin Notification Manager](https://github.com/ulsdevteam/pkp-adminNotificationManager) - Stops site admins from getting every journal's email notifications.
 - [Log Viewer](https://github.com/touhidurabir/logViewer) - Reads and manages log files from the admin area (3.5+).
 - [Scheduled Task Manager](https://github.com/touhidurabir/scheduledTaskManager) - Web interface for scheduled tasks (3.5+).
+- [Indexing Page Manager](https://github.com/ojs-services/indexingPageManager) - Shows the indexes and databases a journal is listed in as a logo gallery on its own page.
 
 ## Migration and Import
 
