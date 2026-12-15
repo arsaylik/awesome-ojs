@@ -43,6 +43,7 @@ Every entry was checked when it was added: the link works, and the project is ei
 - [pkp/containers](https://github.com/pkp/containers) - Official OCI (Docker) image generator for OJS, OMP and OPS, with a ready Docker Compose setup.
 - [dojo](https://github.com/marcbria/dojo) - Ansible playbooks for a Debian server that runs OJS and OMP in Docker behind Traefik.
 - [ojs_updater](https://github.com/ubffm/ojs_updater) - Command-line tool that upgrades a single OJS installation to a newer release.
+- [ojsExtraTools](https://github.com/marcbria/ojsExtraTools) - Some bashscripts helpers created to upgrade and maintain OJS.
 - [PKP URL Health Monitor](https://github.com/marcbria/pkpUrlDashboard) - Checks OJS urls 
 
 ## Themes
