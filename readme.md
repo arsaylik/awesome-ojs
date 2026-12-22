@@ -1,8 +1,8 @@
 # Awesome OJS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of plugins, themes, tools and resources for [Open Journal Systems](https://pkp.sfu.ca/software/ojs/) (OJS).
+> Open source software for managing and publishing scholarly journals.
 
-OJS is free, open source software from the [Public Knowledge Project](https://pkp.sfu.ca/) (PKP) for managing and publishing scholarly journals. More than 50,000 active journals around the world use it. Many entries also work with its sister applications, [Open Monograph Press](https://pkp.sfu.ca/software/omp/) (OMP) and [Open Preprint Systems](https://pkp.sfu.ca/software/ops/) (OPS).
+[Open Journal Systems](https://pkp.sfu.ca/software/ojs/) (OJS) is made by the [Public Knowledge Project](https://pkp.sfu.ca/) (PKP), and more than 50,000 active journals around the world use it. This list collects plugins, themes, tools and resources for it. Many entries also work with its sister applications, [Open Monograph Press](https://pkp.sfu.ca/software/omp/) (OMP) and [Open Preprint Systems](https://pkp.sfu.ca/software/ops/) (OPS).
 
 Every entry was checked when it was added: the link works, and the project is either official or was updated in the last two years. Check the plugin gallery or the project page for the OJS versions it supports.
 
@@ -84,20 +84,20 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Dossier Manager](https://github.com/cboulanger/ojs-dossier-manager) - Plans special issues and thematic sections with invited contributions, personal submission links and deadline reminders (OJS 3.5).
 - [Editor Assignments](https://github.com/cboulanger/ojs-editor-assignments) - Lists each editor's active submissions for journal managers and lets them reassign or remove editors (OJS 3.5).
 - [Document Preview](https://github.com/cboulanger/ojs-document-preview) - Previews DOCX, ODT, PDF and image submission files in the browser without downloading them (OJS 3.5).
+- [Forthcoming](https://github.com/tsv-fi/forthcoming) - Lists articles published ahead of print on a Forthcoming page and keeps their URL and DOI when they later move into an issue.
 
 ### Metadata and Identifiers
 
 - [Crossref Reference Linking](https://github.com/pkp/crossrefReferenceLinking) - Sends article references with the Crossref DOI deposit and links them to their DOIs.
 - [Funding](https://github.com/pkp/funding) - Adds funding data from the Crossref Funder Registry.
-- [ORCID Profile](https://github.com/pkp/orcidProfile) - ORCID integration for OJS 3.3 and 3.4 (built into OJS from 3.5).
 - [ROR](https://github.com/withanage/ror) - Adds Research Organization Registry names to author affiliations in OJS 3.4 (built in from 3.5).
 - [mEDRA](https://github.com/pkp/medra) - Exports and registers DOIs with the mEDRA agency.
 - [DOI in TOC](https://github.com/lepidus/doiInSummary) - Shows article DOIs in the issue table of contents and on the home page.
 - [DOI for Translation](https://github.com/lepidus/DoiForTranslation) - Creates submissions that are translations of other articles.
-- [JATS Template](https://github.com/pkp/jatsTemplate) - Generates a basic JATS XML document for each article.
-- [OAI JATS](https://github.com/pkp/oaiJats) - Serves JATS XML through the OAI-PMH interface.
-- [OpenAIRE](https://github.com/ojsde/openAIRE) - Exposes metadata in the OpenAIRE Guidelines v4 format over OAI-PMH.
-- [geoMetadata](https://github.com/TIBHannover/geoMetadata) - Captures the geospatial properties of articles on a map and shares them.
+- [JATS Template](https://github.com/pkp/jatsTemplate) - Generates a basic JATS XML document for each article (built into OJS from 3.5).
+- [OAI JATS](https://github.com/pkp/oaiJats) - Serves JATS XML through the OAI-PMH interface (built into OJS from 3.5).
+- [OpenAIRE](https://github.com/Academic-Journals-cz/openAIRE) - Exposes metadata in the OpenAIRE Guidelines v4 format over OAI-PMH.
+- [geoMetadata](https://github.com/TIBHannover/ojs-geo-metadata-plugin) - Captures the geospatial properties of articles on a map and shares them (OJS 3.3).
 - [Index Copernicus Export](https://github.com/saddamalsalfi/ojs-index-copernicus-export) - Exports issues as schema-validated Index Copernicus XML.
 - [Wikidata QuickStatements Export](https://github.com/saddamalsalfi/ojs-quickstatements-export) - Exports issues and articles to Wikidata through QuickStatements.
 - [RePEc](https://github.com/lepidus/repec) - Publishes journal metadata in ReDIF format for RePEc indexing.
@@ -116,7 +116,7 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Hypothes.is](https://github.com/asmecher/hypothesis) - Adds Hypothes.is annotation to articles.
 - [Plaudit](https://github.com/lepidus/plaudit) - Shows Plaudit endorsements on the article page.
 - [Open Science Badges](https://github.com/NateWr/openScienceBadges) - Displays the Center for Open Science badges for open data, materials and preregistration.
-- [Publication Facts Label](https://github.com/pkp/pflPlugin) - Shows readers a short label with facts about the article and the journal.
+- [Publication Facts Label](https://github.com/pkp/pflPlugin) - Shows readers a short label with facts about the article and the journal (built into OJS from 3.5.0-2).
 - [Dataverse](https://github.com/lepidus/dataversePlugin) - Deposits research data in Dataverse during submission.
 - [DISCO](https://github.com/Academic-Journals-cz/disco) - Discoverability companion that helps journals reach aggregators, indexing services and readers.
 
@@ -136,6 +136,7 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Galleys and Abstract Stats](https://github.com/lepidus/galleysAndAbstractStats) - Shows access statistics for galleys and abstracts on the article page.
 - [Site Statistics](https://github.com/tsv-fi/siteStatistics) - Builds a public statistics page for the whole site.
 - [SciELO Submissions Report](https://github.com/lepidus/scieloSubmissionsReport) - Exports submission data as the CSV that SciELO asks for.
+- [Reviewers Control Report](https://github.com/lepidus/ReviewersControlReport) - Lists the journal's reviewers with their completed reviews and average quality rating, and exports CSV reports.
 
 ### Security and Sign-in
 
@@ -199,7 +200,6 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 
 ## Data and Research Tools
 
-- [ojsr](https://cran.r-project.org/package=ojsr) - R package that crawls and scrapes OJS journals.
 - [OJS Scraper Starter Kit](https://github.com/IlhamriSKY/OJS-scraper-starterkit) - Python starter kit for scraping journal sites that run OJS.
 - [Global Usage of OJS](https://pkp.sfu.ca/software/ojs/usage-data/) - Statistics on active OJS journals worldwide.
 - [PKP Beacon Data](https://doi.org/10.7910/DVN/OCZNVY) - Open dataset of publications from journals and presses that use PKP software, built from the PKP beacon.
@@ -233,6 +233,7 @@ OJS already ships with many plugins, such as Crossref, DataCite, DOAJ, Google Sc
 - [Plan S Guide](https://docs.pkp.sfu.ca/plan-s/) - Meeting Plan S requirements with OJS.
 - [Translating Guide](https://docs.pkp.sfu.ca/translating-guide/) - How to translate PKP software.
 - [PKP PN Guide](https://docs.pkp.sfu.ca/pkp-pn/) - Using the PKP Preservation Network.
+- [Plugin Inventory](https://docs.pkp.sfu.ca/plugin-inventory/en/) - How to install, enable and configure plugins, with links to the documentation of existing plugins.
 
 ## Learning and Community
 
