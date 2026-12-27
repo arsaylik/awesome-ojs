@@ -1,0 +1,32 @@
+name: Suggest an entry
+description: Suggest a plugin, theme or tool for the list
+title: "Add: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The project page or repository, not a download file.
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: What it does
+      description: One short sentence, as you would explain it to a journal editor.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: OJS versions it works with
+      placeholder: "3.4, 3.5"
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Check
+      options:
+        - label: The source code is public, and it was updated in the last two years.
+          required: true
